@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_testimonials_items",
+  "info": {
+    "displayName": "Testimonial Item",
+    "description": "Single testimonial/review"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "rating": {
+      "type": "integer",
+      "default": 5,
+      "min": 1,
+      "max": 5
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "highlight": {
+      "type": "boolean",
+      "default": false
+    },
+    "avatar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}
+

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_footer_links",
+  "info": {
+    "displayName": "Link Item",
+    "description": "Footer navigation link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

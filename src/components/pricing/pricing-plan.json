@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_pricing_plans",
+  "info": {
+    "displayName": "Pricing Plan",
+    "description": "Single pricing plan/package"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "string",
+      "required": true
+    },
+    "originalPrice": {
+      "type": "string"
+    },
+    "badge": {
+      "type": "string"
+    },
+    "badgeBgColor": {
+      "type": "string",
+      "default": "#F4A825"
+    },
+    "highlight": {
+      "type": "boolean",
+      "default": false
+    },
+    "description": {
+      "type": "text"
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.feature"
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": "احجز الآن"
+    }
+  }
+}
+

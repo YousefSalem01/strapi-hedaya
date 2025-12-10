@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_programmes_items",
+  "info": {
+    "displayName": "Programme Item",
+    "description": "Educational programme card"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "level": {
+      "type": "string",
+      "required": true
+    },
+    "iconBgColor": {
+      "type": "string",
+      "default": "#0F5132"
+    },
+    "duration": {
+      "type": "string"
+    },
+    "shortDescription": {
+      "type": "text"
+    },
+    "highlights": {
+      "type": "component",
+      "repeatable": true,
+      "component": "programmes.highlight"
+    },
+    "ctaLabel": {
+      "type": "string",
+      "default": "ابدأ الآن"
+    }
+  }
+}
+

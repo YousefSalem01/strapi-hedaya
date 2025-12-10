@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_hero_highlight_items",
+  "info": {
+    "displayName": "Highlight Item",
+    "description": "Hero section highlight badge"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

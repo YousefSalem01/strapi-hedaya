@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_programmes_highlights",
+  "info": {
+    "displayName": "Programme Highlight",
+    "description": "Single programme highlight point"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

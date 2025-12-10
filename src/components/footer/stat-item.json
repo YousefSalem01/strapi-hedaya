@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_footer_stats",
+  "info": {
+    "displayName": "Footer Stat",
+    "description": "Footer trust badge statistic"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "integer",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

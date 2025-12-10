@@ -1,0 +1,46 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer_sections",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "Footer Section",
+    "description": "Footer contact info, links, and trust stats"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "contactEmail": {
+      "type": "email"
+    },
+    "contactPhone": {
+      "type": "string"
+    },
+    "showSocial": {
+      "type": "boolean",
+      "default": true
+    },
+    "socialLinks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.social-link"
+    },
+    "usefulLinks": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.link-item"
+    },
+    "stats": {
+      "type": "component",
+      "repeatable": true,
+      "component": "footer.stat-item"
+    }
+  }
+}
+

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_testimonials_stats",
+  "info": {
+    "displayName": "Stat Item",
+    "description": "Statistics number display"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "integer",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "string",
+      "default": "users"
+    }
+  }
+}
+

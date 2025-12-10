@@ -1,0 +1,42 @@
+{
+  "kind": "singleType",
+  "collectionName": "testimonial_sections",
+  "info": {
+    "singularName": "testimonials",
+    "pluralName": "testimonials-sections",
+    "displayName": "Testimonials Section",
+    "description": "Testimonials cards and stats strip"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "showStats": {
+      "type": "boolean",
+      "default": true
+    },
+    "stats": {
+      "type": "component",
+      "repeatable": true,
+      "component": "testimonials.stat-item"
+    },
+    "testimonials": {
+      "type": "component",
+      "repeatable": true,
+      "component": "testimonials.testimonial-item"
+    }
+  }
+}
+

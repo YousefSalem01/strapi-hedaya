@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "pricing_sections",
+  "info": {
+    "singularName": "pricing",
+    "pluralName": "pricings",
+    "displayName": "Pricing Section",
+    "description": "Pricing plans, currency, and billing notes"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "billingPeriod": {
+      "type": "string"
+    },
+    "billingNote": {
+      "type": "text"
+    },
+    "plans": {
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.pricing-plan"
+    }
+  }
+}
+

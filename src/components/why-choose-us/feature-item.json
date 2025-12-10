@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_why_feature_items",
+  "info": {
+    "displayName": "Feature Item",
+    "description": "Why choose us feature card"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "required": true,
+      "default": "star_check"
+    },
+    "iconBgColor": {
+      "type": "string",
+      "default": "#0F5132"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    }
+  }
+}
+
